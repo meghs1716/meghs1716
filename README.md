@@ -14,9 +14,9 @@
 
 ## about me ☕
 
-🌷student in 3rd year
-📊 Interested in machine learning, analytics & visualization  
-🧠 currently learning and doing end-to-end ml projects 
+🌷AIML Student 
+📊 Interested in everything about AI
+🧠 currently learning RAG
 
 ---
 
@@ -42,11 +42,10 @@
 
 ## interests 🌸
 
-📈  Data Science
-📊 analytics & visualization  
-🧠 machine learning  
-👁️ computer vision  
-☕ cozy coding sessions  
+-Agentic AI
+-analytics & visualization  
+-machine learning  
+  
 
 
 ---
