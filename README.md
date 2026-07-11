@@ -12,11 +12,11 @@
 
 ---
 
-## about me ☕
+## About me ☕
 
-🌷AIML Student 
-📊 Interested in everything about AI
-🧠 currently learning RAG
+🌷Ug student in AI&ML,2028 Batch
+📊 Intrested in Agentic AI
+🧠 Building something everyday
 
 ---
 
@@ -43,8 +43,8 @@
 ## interests 🌸
 
 -Agentic AI
--analytics & visualization  
--machine learning  
+-Core ML  
+-Thinking patterns
   
 
 
