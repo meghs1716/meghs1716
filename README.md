@@ -2,7 +2,7 @@
 
 # 🌷Meghana
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Quicksand&size=22&pause=1000&color=C8A27A&center=true&vCenter=true&width=500&lines=Every+day+ML+%7C+Data+%7C+Stats;LLMs+%7C+Deep+Learning;Thoughts->+Insights;" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Quicksand&size=22&pause=1000&color=C8A27A&center=true&vCenter=true&width=500&lines=Agentic+AI+%7C+RAG+%7C+LANGGRAPH;LLMs+%7C+Deep+Learning;Building frameworks;" />
 
 <br>
 
@@ -14,9 +14,9 @@
 
 ## About me ☕
 
-🌷Ug student in AI&ML,2028 Batch
-📊 Intrested in Agentic AI
-🧠 Building something everyday
+🌷student in AIML(Batch-2028)
+📊 Agentic AI Engineer/AI engineer
+🧠 contributing everyday
 
 ---
 
@@ -40,11 +40,7 @@
 
 ---
 
-## interests 🌸
 
--Agentic AI
--Core ML  
--Thinking patterns
   
 
 
